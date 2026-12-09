@@ -54,7 +54,7 @@
     "@cloudflare/vite-plugin": "1.72.1",
     "@cloudflare/workers-types": "5.20261203.1",
     "@react-pdf/renderer": "^4.9.2",
-    "@sindresorhus/slugify": "^3.0.1",
+    "@sindresorhus/slugify": "^4.0.1",
     "@types/katex": "^0.16.8",
     "@types/node": "~26.6.11",
     "@types/react": "19.3.3",
