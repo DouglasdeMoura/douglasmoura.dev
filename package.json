@@ -51,8 +51,8 @@
     "workers-og": "^0.0.27"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.70.2",
-    "@cloudflare/workers-types": "5.20261129.1",
+    "@cloudflare/vite-plugin": "1.72.1",
+    "@cloudflare/workers-types": "5.20261203.1",
     "@react-pdf/renderer": "^4.9.2",
     "@sindresorhus/slugify": "^3.0.1",
     "@types/katex": "^0.16.8",
@@ -62,14 +62,14 @@
     "citty": "^0.2.2",
     "colorette": "^2.0.20",
     "consola": "^3.4.2",
-    "lefthook": "^2.2.4",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "lefthook": "^2.3.1",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "tsx": "^4.23.15",
     "typescript": "5.9.3",
-    "ultracite": "8.3.1",
-    "vite": "8.4.0",
-    "wrangler": "4.169.1"
+    "ultracite": "8.3.2",
+    "vite": "8.4.1",
+    "wrangler": "4.171.0"
   },
   "pnpm": {
     "overrides": {
