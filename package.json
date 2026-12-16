@@ -51,7 +51,7 @@
     "workers-og": "^0.0.27"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.1",
+    "@cloudflare/vite-plugin": "1.72.2",
     "@cloudflare/workers-types": "5.20261210.1",
     "@react-pdf/renderer": "^4.9.2",
     "@sindresorhus/slugify": "^3.0.1",
